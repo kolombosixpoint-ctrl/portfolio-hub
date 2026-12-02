@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FashionStore – Style Delivered</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">FASHION<span>STORE</span></a>
+  <div class="nav-links">
+    <a href="index.html" class="active">Shop</a>
+    <a href="account.html">Account</a>
+    <a href="#" onclick="openCart()">🛒 <span id="cart-count-nav">0</span></a>
+    <div style="position:relative">
+      <button class="notif-btn" onclick="toggleNotif()" id="notif-btn-wrap">
+        🔔 <span class="notif-badge hidden" id="notif-count"></span>
+      </button>
+      <div class="notif-dropdown" id="notif-dropdown">
+        <div class="notif-header-d">Notifications <button onclick="markNotifRead()" style="float:right;background:none;border:none;color:#e91e8c;font-size:12px;cursor:pointer;font-weight:700">Mark all read</button></div>
+        <div id="notif-list"></div>
+      </div>
+    </div>
+    <span id="nav-name" style="color:#aaa;font-size:13px;margin-left:4px"></span>
+    <a href="#" onclick="logout()" id="logout-btn" class="hidden">Logout</a>
+    <a href="auth.html" id="login-btn">Login</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h1>STYLE IS <span>EVERYTHING</span></h1>
+  <p>Premium fashion for every style, every season</p>
+  <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+    <button class="btn btn-primary" onclick="scrollToShop()">Shop Now →</button>
+    <a href="account.html#requests" class="btn" style="background:rgba(255,255,255,0.1);color:#fff;border:1px solid rgba(255,255,255,0.3)">Custom Request ✨</a>
+  </div>
+</div>
+
+<!-- CATEGORY BAR -->
+<div class="cat-bar" id="cat-bar">
+  <button class="cat-btn active" onclick="setCategory('','',this)">All</button>
+  <button class="cat-btn" onclick="setCategory('men','',this)">👔 Men</button>
+  <button class="cat-btn" onclick="setCategory('women','',this)">👗 Women</button>
+  <button class="cat-btn" onclick="setCategory('kids','',this)">🧒 Kids</button>
+  <button class="cat-btn" onclick="setCategory('oldies','',this)">👴 Oldies</button>
+  <button class="cat-btn" onclick="setCategory('sports','',this)">⚽ Sports</button>
+</div>
+
+<!-- SUBCAT BAR -->
+<div class="subcat-bar" id="subcat-bar" style="display:none">
+  <button class="subcat-btn active" onclick="setSubcat('',this)">All</button>
+  <button class="subcat-btn" onclick="setSubcat('tops',this)">👕 Tops</button>
+  <button class="subcat-btn" onclick="setSubcat('bottoms',this)">👖 Bottoms</button>
+  <button class="subcat-btn" onclick="setSubcat('head',this)">🧢 Head</button>
+  <button class="subcat-btn" onclick="setSubcat('feet',this)">👟 Feet</button>
+</div>
+
+<!-- SEARCH BAR -->
+<div id="shop-anchor" style="background:#fff;padding:14px 32px;border-bottom:1px solid #f0f0f0">
+  <input type="text" id="search-input" placeholder="🔍 Search products..." oninput="searchProducts()"
+    style="width:100%;max-width:480px;padding:10px 16px;border:1.5px solid #e0e0e0;border-radius:24px;font-size:14px;outline:none">
+</div>
+
+<!-- PRODUCTS -->
+<div class="page">
+  <div class="flex justify-between mb-16" style="align-items:center">
+    <div class="page-title" style="margin:0" id="section-label">All Products</div>
+    <span class="text-muted" id="product-count"></span>
+  </div>
+  <div class="products-grid" id="products-grid">
+    <div class="empty-state" style="grid-column:1/-1"><div class="es-icon">👗</div>Loading products...</div>
+  </div>
+</div>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cart-drawer">
+  <div class="cart-header">
+    <h3>🛒 Your Cart</h3>
+    <button onclick="closeCart()" style="background:none;border:none;font-size:22px;cursor:pointer;color:#aaa">✕</button>
+  </div>
+  <div class="cart-body" id="cart-body">
+    <div class="empty-state"><div class="es-icon">🛒</div>Cart is empty</div>
+  </div>
+  <div class="cart-footer" id="cart-footer" style="display:none">
+    <div class="cart-total"><span>Total</span><span id="cart-total-price">KES 0</span></div>
+    <button class="btn btn-primary btn-full" onclick="proceedCheckout()">Checkout →</button>
+  </div>
+</div>
+<div id="cart-overlay" onclick="closeCart()" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.3);z-index:499"></div>
+
+<!-- PRODUCT DETAIL MODAL -->
+<div class="modal-overlay" id="product-modal">
+  <div class="modal" style="max-width:600px">
+    <button class="modal-close" onclick="closeModal('product-modal')">✕</button>
+    <div id="product-detail-content"></div>
+  </div>
+</div>
+
+<!-- CHECKOUT MODAL -->
+<div class="modal-overlay" id="checkout-modal">
+  <div class="modal">
+    <button class="modal-close" onclick="closeModal('checkout-modal')">✕</button>
+    <div class="modal-title">Complete Your Order</div>
+    <div id="checkout-alert" class="alert hidden"></div>
+    <div class="form-group"><label>Delivery Address</label><textarea id="co-addr" rows="3" placeholder="Enter your full delivery address"></textarea></div>
+    <div class="form-group"><label>Order Notes (optional)</label><input type="text" id="co-notes" placeholder="Any special instructions?"></div>
+    <div id="co-summary" style="background:#fafafa;border-radius:10px;padding:14px;margin-bottom:16px;font-size:14px"></div>
+    <button class="btn btn-primary btn-full" onclick="placeOrder()">Place Order 🎉</button>
+  </div>
+</div>
+
+<script>
+let currentCategory = '', currentSubcat = '', me = null, cartData = [];
+
+async function init() {
+  const res = await fetch('api/auth.php?action=me');
+  if (res.ok) {
+    me = await res.json();
+    document.getElementById('nav-name').textContent = me.name;
+    document.getElementById('logout-btn').classList.remove('hidden');
+    document.getElementById('login-btn').classList.add('hidden');
+    loadCart(); loadNotifications();
+    setInterval(loadNotifications, 12000);
+  }
+  loadProducts();
+}
+
+async function loadProducts(cat='', subcat='', search='') {
+  let url = 'api/products.php?action=list';
+  if (cat)    url += '&category='+encodeURIComponent(cat);
+  if (subcat) url += '&subcategory='+encodeURIComponent(subcat);
+  if (search) url += '&search='+encodeURIComponent(search);
+  const res  = await fetch(url);
+  const data = await res.json();
+  const prods= data.products || [];
+  document.getElementById('product-count').textContent = prods.length + ' items';
+  const grid = document.getElementById('products-grid');
+  if (!prods.length) {
+    grid.innerHTML = '<div class="empty-state" style="grid-column:1/-1"><div class="es-icon">👗</div>No products found</div>';
+    return;
+  }
+  grid.innerHTML = prods.map(p => `
+    <div class="product-card" onclick="viewProduct(${p.id})">
+      ${p.image
+        ? `<img class="product-img" src="${p.image}" alt="${p.name}" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">`
+        : ''}
+      <div class="product-img-placeholder" ${p.image?'style="display:none"':''}>👗</div>
+      <div class="product-badge">${p.category.toUpperCase()}</div>
+      <div class="product-info">
+        <div class="product-cat">${p.category} / ${p.subcategory}</div>
+        <div class="product-name">${p.name}</div>
+        <div class="product-price">KES ${Number(p.price).toLocaleString()}</div>
+        <div class="product-actions">
+          <button class="btn btn-primary btn-sm" onclick="event.stopPropagation();quickAdd(${p.id},'${p.name}',${p.price})">+ Cart</button>
+          <button class="btn btn-secondary btn-sm" onclick="event.stopPropagation();viewProduct(${p.id})">View</button>
+        </div>
+      </div>
+    </div>`).join('');
+}
+
+async function viewProduct(id) {
+  const res = await fetch('api/products.php?action=get&id='+id);
+  const p   = await res.json();
+  const div = document.getElementById('product-detail-content');
+  div.innerHTML = `
+    ${p.image ? `<img class="prod-detail-img" src="${p.image}" alt="${p.name}">` : '<div class="product-img-placeholder" style="border-radius:12px;margin-bottom:16px;height:240px">👗</div>'}
+    <div style="font-size:12px;color:#e91e8c;font-weight:700;text-transform:uppercase;margin-bottom:4px">${p.category} / ${p.subcategory}</div>
+    <h2 style="font-size:20px;font-weight:900;margin-bottom:8px">${p.name}</h2>
+    <div style="font-size:22px;font-weight:900;color:#111;margin-bottom:12px">KES ${Number(p.price).toLocaleString()}</div>
+    <p style="color:#666;font-size:14px;margin-bottom:16px">${p.description||''}</p>
+    ${p.sizes?.length ? `<div class="card-title">Select Size</div><div class="size-grid">${p.sizes.map(s=>`<button class="size-btn" onclick="selectSize(this,'${s}')">${s}</button>`).join('')}</div>` : ''}
+    ${p.colors?.length ? `<div class="card-title" style="margin-top:12px">Select Color</div><div class="request-colors">${p.colors.map(c=>`<div class="color-dot" style="background:${c}" title="${c}" onclick="selectColor(this,'${c}')"></div>`).join('')}</div>` : ''}
+    <div style="display:flex;gap:10px;margin-top:16px">
+      <button class="btn btn-primary" style="flex:1" onclick="addToCart(${p.id},'${p.name}',${p.price})">Add to Cart 🛒</button>
+    </div>
+    <div style="font-size:12px;color:#aaa;margin-top:10px">👁️ ${p.views} views • Stock: ${p.stock}</div>`;
+  document.getElementById('product-modal').classList.add('open');
+  window._currentProductId = id;
+}
+
+let _selSize = '', _selColor = '';
+function selectSize(el, sz) {
+  document.querySelectorAll('.size-btn').forEach(b=>b.classList.remove('selected'));
+  el.classList.add('selected'); _selSize = sz;
+}
+function selectColor(el, cl) {
+  document.querySelectorAll('.color-dot').forEach(d=>d.classList.remove('selected'));
+  el.classList.add('selected'); _selColor = cl;
+}
+
+async function addToCart(pid, name, price) {
+  if (!me) return window.location = 'auth.html';
+  const res = await fetch('api/store.php?action=cart_add', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({product_id:pid, size:_selSize, color:_selColor, quantity:1})
+  });
+  const d = await res.json();
+  if (res.ok) { closeModal('product-modal'); loadCart(); openCart(); }
+  else alert(d.error);
+}
+
+async function quickAdd(pid, name, price) {
+  if (!me) return window.location = 'auth.html';
+  await fetch('api/store.php?action=cart_add', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({product_id:pid, size:'', color:'', quantity:1})
+  });
+  loadCart();
+}
+
+async function loadCart() {
+  if (!me) return;
+  const res  = await fetch('api/store.php?action=cart_list');
+  const data = await res.json();
+  cartData   = data.cart || [];
+  const total= data.total || 0;
+  document.getElementById('cart-count-nav').textContent = cartData.length;
+  const body = document.getElementById('cart-body');
+  if (!cartData.length) {
+    body.innerHTML = '<div class="empty-state"><div class="es-icon">🛒</div>Cart is empty</div>';
+    document.getElementById('cart-footer').style.display = 'none';
+    return;
+  }
+  body.innerHTML = cartData.map(i=>`
+    <div class="cart-item">
+      ${i.image ? `<img class="cart-item-img" src="${i.image}">` : '<div class="cart-item-img" style="display:flex;align-items:center;justify-content:center;font-size:28px">👗</div>'}
+      <div class="cart-item-info">
+        <div class="cart-item-name">${i.name}</div>
+        <div class="cart-item-size">${i.size||'—'} ${i.color?'• <span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:'+i.color+'"></span>':''}</div>
+        <div style="display:flex;justify-content:space-between;align-items:center">
+          <div class="cart-item-price">KES ${Number(i.price*i.quantity).toLocaleString()}</div>
+          <button class="btn btn-danger btn-sm" onclick="removeFromCart(${i.id})">✕</button>
+        </div>
+      </div>
+    </div>`).join('');
+  document.getElementById('cart-total-price').textContent = 'KES '+Number(total).toLocaleString();
+  document.getElementById('cart-footer').style.display = 'block';
+}
+
+async function removeFromCart(cid) {
+  await fetch('api/store.php?action=cart_remove&id='+cid, {method:'POST'});
+  loadCart();
+}
+
+function openCart()  { document.getElementById('cart-drawer').classList.add('open'); document.getElementById('cart-overlay').style.display='block'; }
+function closeCart() { document.getElementById('cart-drawer').classList.remove('open'); document.getElementById('cart-overlay').style.display='none'; }
+
+function proceedCheckout() {
+  if (!me) return window.location = 'auth.html';
+  closeCart();
+  const summary = document.getElementById('co-summary');
+  summary.innerHTML = cartData.map(i=>`<div style="display:flex;justify-content:space-between;margin-bottom:4px"><span>${i.name} x${i.quantity}</span><span>KES ${Number(i.price*i.quantity).toLocaleString()}</span></div>`).join('')
+    + `<div style="border-top:1px solid #eee;padding-top:8px;margin-top:8px;font-weight:800;display:flex;justify-content:space-between"><span>Total</span><span>${document.getElementById('cart-total-price').textContent}</span></div>`;
+  document.getElementById('checkout-modal').classList.add('open');
+}
+
+async function placeOrder() {
+  const addr  = document.getElementById('co-addr').value.trim();
+  const notes = document.getElementById('co-notes').value.trim();
+  if (!addr) return showAlert('co', 'Delivery address required');
+  const res  = await fetch('api/store.php?action=order_place', {
+    method:'POST', headers:{'Content-Type':'application/json'},
+    body: JSON.stringify({address:addr, notes})
+  });
+  const data = await res.json();
+  if (!res.ok) return showAlert('co', data.error||'Failed');
+  showAlert('co', '🎉 Order placed! #'+data.id, 'success');
+  setTimeout(()=>{ closeModal('checkout-modal'); loadCart(); }, 1500);
+}
+
+function setCategory(cat, subcat, btn) {
+  currentCategory = cat; currentSubcat = '';
+  document.querySelectorAll('.cat-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.getElementById('subcat-bar').style.display = cat ? 'flex' : 'none';
+  document.getElementById('section-label').textContent = cat ? cat.charAt(0).toUpperCase()+cat.slice(1) : 'All Products';
+  document.querySelectorAll('.subcat-btn').forEach(b=>b.classList.remove('active'));
+  document.querySelector('.subcat-btn')?.classList.add('active');
+  loadProducts(cat,'');
+}
+
+function setSubcat(sub, btn) {
+  currentSubcat = sub;
+  document.querySelectorAll('.subcat-btn').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  loadProducts(currentCategory, sub);
+}
+
+let searchTimer;
+function searchProducts() {
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(()=>{ loadProducts(currentCategory, currentSubcat, document.getElementById('search-input').value); }, 300);
+}
+
+async function loadNotifications() {
+  if (!me) return;
+  const res  = await fetch('api/store.php?action=notif_list');
+  const data = await res.json();
+  const notes= data.notifications || [];
+  const unread= notes.filter(n=>!n.is_read).length;
+  const badge = document.getElementById('notif-count');
+  badge.textContent = unread;
+  badge.classList.toggle('hidden', unread===0);
+  document.getElementById('notif-list').innerHTML = notes.length
+    ? notes.map(n=>`<div class="notif-item ${n.is_read?'':'unread'}">
+        <div class="notif-title-d">${n.title}</div>
+        <div class="notif-body-d">${n.body}</div>
+        <div class="notif-time-d">${new Date(n.created_at).toLocaleString()}</div>
+      </div>`).join('')
+    : '<div class="notif-item">No notifications</div>';
+}
+
+async function markNotifRead() {
+  await fetch('api/store.php?action=notif_read',{method:'POST'});
+  loadNotifications();
+}
+
+function toggleNotif() { document.getElementById('notif-dropdown').classList.toggle('open'); }
+function closeModal(id){ document.getElementById(id).classList.remove('open'); }
+function scrollToShop(){ document.getElementById('shop-anchor').scrollIntoView({behavior:'smooth'}); }
+
+function showAlert(prefix, msg, type='error') {
+  const a = document.getElementById(prefix+'-alert') || document.getElementById(prefix+'alert');
+  if (!a) return alert(msg);
+  a.className = `alert alert-${type}`;
+  a.textContent = msg;
+}
+
+async function logout() {
+  await fetch('api/auth.php?action=logout');
+  window.location = 'auth.html';
+}
+
+document.addEventListener('click', e => {
+  if (!e.target.closest('#notif-btn-wrap') && !e.target.closest('.notif-dropdown'))
+    document.getElementById('notif-dropdown').classList.remove('open');
+});
+
+init();
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+{
+  "shopName": "Matrix Movies",
+  "currency": "KES",
+  "genres": ["Action", "Adventure", "Animation", "Comedy", "Drama", "Science Fiction", "Thriller"],
+  "titles": [
+    {
+      "id": "test-01",
+      "title": "The Last Lantern",
+      "genre": "Adventure",
+      "format": "Film",
+      "releaseYear": 2024,
+      "summary": "A fictional test listing about a night journey to relight a remote lighthouse.",
+      "featured": true,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-02",
+      "title": "Signal at Dawn",
+      "genre": "Science Fiction",
+      "format": "Film",
+      "releaseYear": 2023,
+      "summary": "A fictional test listing about a radio message arriving from an unknown place.",
+      "featured": true,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-03",
+      "title": "Market Street Detectives",
+      "genre": "Comedy",
+      "format": "TV Series",
+      "releaseYear": 2025,
+      "summary": "A fictional test listing about neighbours solving small mysteries together.",
+      "featured": false,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-04",
+      "title": "The Green Atlas",
+      "genre": "Adventure",
+      "format": "Film",
+      "releaseYear": 2022,
+      "summary": "A fictional test listing about a mapmaker exploring a changing landscape.",
+      "featured": false,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-05",
+      "title": "Quiet Orbit",
+      "genre": "Drama",
+      "format": "Film",
+      "releaseYear": 2025,
+      "summary": "A fictional test listing about a small crew keeping a research station running.",
+      "featured": true,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-06",
+      "title": "Paper Moon Parade",
+      "genre": "Animation",
+      "format": "Film",
+      "releaseYear": 2021,
+      "summary": "A fictional test listing about a paper artist whose drawings come to life.",
+      "featured": false,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-07",
+      "title": "River of Echoes",
+      "genre": "Drama",
+      "format": "Film",
+      "releaseYear": 2020,
+      "summary": "A fictional test listing about friends rebuilding a community archive.",
+      "featured": false,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-08",
+      "title": "Copper Horizon",
+      "genre": "Action",
+      "format": "Film",
+      "releaseYear": 2024,
+      "summary": "A fictional test listing about a courier racing to deliver a vital message.",
+      "featured": false,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-09",
+      "title": "The Blue Workshop",
+      "genre": "Comedy",
+      "format": "TV Series",
+      "releaseYear": 2023,
+      "summary": "A fictional test listing about a team turning broken gadgets into inventions.",
+      "featured": false,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    },
+    {
+      "id": "test-10",
+      "title": "Beneath the Old Bridge",
+      "genre": "Thriller",
+      "format": "Film",
+      "releaseYear": 2022,
+      "summary": "A fictional test listing about a forgotten box discovered during repairs.",
+      "featured": true,
+      "demoOnly": true,
+      "publiclyDownloadable": false,
+      "posterImage": ""
+    }
+  ],
+  "updates": []
+}

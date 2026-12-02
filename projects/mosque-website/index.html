@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#164b4b">
+  <meta name="description" content="A mosque community for prayer, learning, and service.">
+  <title>Mosque Name | Prayer, learning, service</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="draft-ribbon">DRAFT SITE <span>Add the mosque name, verified prayer timetable, address, and contact details before launch.</span></div>
+  <header class="site-header">
+    <a class="wordmark" href="#home" aria-label="Mosque Name home">
+      <span class="wordmark-symbol" aria-hidden="true">م</span>
+      <span>MOSQUE NAME<small>PRAYER · LEARNING · SERVICE</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#welcome">Welcome</a>
+      <a href="#prayer">Prayer times</a>
+      <a href="#learning">Learning</a>
+      <a href="#community">Community</a>
+      <a href="#library">Library</a>
+      <a class="nav-contact" href="#contact">Visit us</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&amp;fit=crop&amp;w=1440&amp;q=72" alt="Mosque architecture beneath an open sky" fetchpriority="high">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="hero-kicker"><span></span> PEACE BE UPON YOU</p>
+        <h1 id="hero-title">A place to pray.<br>A community to grow with.</h1>
+        <p class="hero-copy">Find space for worship, thoughtful learning, and care for neighbours in every season of life.</p>
+        <a class="hero-link" href="#prayer">Plan your visit <span aria-hidden="true">&#8594;</span></a>
+      </div>
+      <div class="hero-caption">MOSQUE NAME <span>PRAYER · LEARNING · SERVICE</span></div>
+    </section>
+
+    <section class="welcome section-wrap" id="welcome">
+      <div class="section-label"><span>01</span> ASSALAMU ALAIKUM</div>
+      <div class="welcome-copy">
+        <h2>A community<br>built around care.</h2>
+        <div>
+          <p>Our mosque is a place to worship, learn, and support one another. Whether you are coming for prayer, seeking knowledge, or looking for community, you are welcome here.</p>
+          <a class="text-link" href="#community">Discover our community <span aria-hidden="true">&#8594;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="prayer-band" id="prayer">
+      <div class="prayer-inner">
+        <div class="section-label"><span>02</span> COME TO PRAYER</div>
+        <div class="prayer-details">
+          <div><p class="overline">DAILY PRAYERS</p><h2>Prayer timetable</h2><p>Confirm today’s verified times with the mosque before visiting.</p></div>
+          <div class="today-stamp"><span id="today-weekday"></span><strong id="today-date"></strong></div>
+        </div>
+        <div class="jumuah-note"><span>FRIDAY</span><p>Jumu'ah time and arrival guidance to be confirmed by the mosque.</p></div>
+      </div>
+    </section>
+
+    <section class="learning section-wrap" id="learning">
+      <div class="section-label"><span>03</span> KNOWLEDGE FOR EVERY AGE</div>
+      <div class="learning-heading"><h2>Learn and grow<br>together.</h2><p>Programs and class times will be published here once confirmed by the mosque team.</p></div>
+      <div class="program-list">
+        <article><span class="list-number">01</span><div><h3>Qur'an and Arabic</h3><p>Learning opportunities for children and adults.</p></div><span class="list-mark" aria-hidden="true">+</span></article>
+        <article><span class="list-number">02</span><div><h3>Family and youth</h3><p>Activities that help families connect and thrive.</p></div><span class="list-mark" aria-hidden="true">+</span></article>
+        <article><span class="list-number">03</span><div><h3>Community support</h3><p>Practical care and service for neighbours.</p></div><span class="list-mark" aria-hidden="true">+</span></article>
+      </div>
+    </section>
+
+    <section class="library section-wrap" id="library">
+      <div class="section-label"><span>04</span> QUR'AN LIBRARY</div>
+      <div class="library-grid">
+        <article class="library-card">
+          <h3>Download Qur'an study resources</h3>
+          <p>Access reading guides, Arabic study notes, and reflection materials for personal learning.</p>
+          <div class="library-actions">
+            <a href="documents/quran-study-guide.txt" download>Download guide</a>
+            <a href="#contact">Request more</a>
+          </div>
+        </article>
+
+        <article class="library-card">
+          <h3>Share a resource</h3>
+          <p>Members can upload notes, memorization plans, or study files for the community.</p>
+          <label class="upload-box">
+            <input type="file" id="mosque-upload" multiple>
+            <span>Choose files</span>
+          </label>
+          <ul class="upload-list" id="mosque-upload-list"></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="visit-band" id="community">
+      <div><p class="overline">A PLACE IN THE COMMUNITY</p><h2>Come as you are.<br>There is room for you.</h2></div>
+      <p>Community events, announcements, and volunteer opportunities will be added by the mosque team.</p>
+      <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">&#8594;</span></a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <a class="wordmark footer-mark" href="#home"><span class="wordmark-symbol" aria-hidden="true">م</span><span>MOSQUE NAME<small>PRAYER · LEARNING · SERVICE</small></span></a>
+    <div class="footer-message"><p class="overline">YOU ARE WELCOME</p><p>Mosque address, phone, email, and social links to be added.</p></div>
+    <a class="back-top" href="#home">Back to top <span aria-hidden="true">&#8593;</span></a>
+    <div class="footer-bottom"><span>MOSQUE NAME · WEBSITE DRAFT</span><span>Image: Unsplash</span></div>
+  </footer>
+</body>
+</html>

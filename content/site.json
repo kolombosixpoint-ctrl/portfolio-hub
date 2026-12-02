@@ -1,0 +1,272 @@
+{
+  "name": "Collins Muli Wambua",
+  "brand": "Tankload Websites",
+  "parentCompany": "Kolombo Web Enterprise",
+  "footer": "Tankload Websites · A digital services brand of Kolombo Web Enterprise · Nairobi, Kenya",
+  "tagline": "Software developer • builder • problem solver",
+  "intro": "Software developer and technology implementer building practical digital solutions for business, learning, and community. Explore my software projects and hands-on infrastructure work.",
+  "previewImage": "content/images/church-website.jpg",
+  "profileImage": "content/images/optimized/cover-image.webp",
+  "focus": "Full-stack + product",
+  "strengths": "Web, APIs, systems, learning tools",
+  "goal": "Build useful software",
+  "profileSkills": [
+    {
+      "title": "Electrical appliance handling & maintenance",
+      "description": "Careful appliance handling, condition checks, and routine maintenance. Electrical work should remain within appropriate training and safe isolation procedures.",
+      "keywords": ["electrical appliances", "electronics", "maintenance", "repair", "device"]
+    },
+    {
+      "title": "Marketing, sales & customer service",
+      "description": "Customer-facing product and service enquiries, sales support, clear communication, and follow-up.",
+      "keywords": ["marketing", "sales", "customer care", "products", "communication"]
+    },
+    {
+      "title": "Front-desk & operations support",
+      "description": "Welcoming enquiries, organizing information, assisting visitors, and coordinating day-to-day service needs.",
+      "keywords": ["front desk", "reception", "operations", "visitors", "coordination"]
+    },
+    {
+      "title": "Data science & information management",
+      "description": "Foundational data preparation, validation, SQL and spreadsheet analysis, and structured reporting.",
+      "keywords": ["data", "science", "analysis", "SQL", "Excel", "database", "validation", "records"]
+    },
+    {
+      "title": "Agility, performance & teamwork",
+      "description": "Adapting to changing priorities, organizing tasks, and delivering dependable work to agreed timelines.",
+      "keywords": ["agile", "adaptability", "performance", "teamwork", "organization"]
+    },
+    {
+      "title": "Meticulous calculations & data checking",
+      "description": "A careful approach to figures, formula checks, reconciliations, and validation before reporting results.",
+      "keywords": ["calculations", "figures", "accuracy", "reconciliation", "Excel", "checking"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Supermarket System (Kolombo Market)",
+      "description": "A multi-branch supermarket dashboard and operations prototype with category-driven reporting, branch overview, low-stock checks, and sales tracking.",
+      "status": "Retail system · local prototype",
+      "previewImage": "content/images/supermarket managerial page.jpg",
+      "url": "projects/supermarket-system/index.html",
+      "linkLabel": "Open project"
+    },
+    {
+      "title": "TuitionCenter (StudyFlow)",
+      "description": "Student booking, teacher acceptance, private online session rooms, and a shared lesson whiteboard built on a secure JavaScript server.",
+      "status": "Education platform · local Node.js app",
+      "previewImage": "content/images/tution center cover image.jpg",
+      "url": "projects/tuition-center/index.html",
+      "linkLabel": "Open project"
+    },
+    {
+      "title": "Church Website",
+      "description": "A community-focused church website concept for sermons, events, and faith-based communication.",
+      "status": "Community site · draft",
+      "previewImage": "content/images/church-website.jpg",
+      "url": "projects/church-website/index.html",
+      "linkLabel": "Open project"
+    },
+    {
+      "title": "Mosque Website",
+      "description": "A digital mosque website concept with prayer information, learning resources, and community communication.",
+      "status": "Faith portal · local project",
+      "previewImage": "content/images/mosque-preview.jpg",
+      "url": "projects/mosque-website/index.html",
+      "linkLabel": "Explore Application"
+    },
+    {
+      "title": "Fashion Store",
+      "description": "Modern digital catalog storefront prototype showcasing seasonal trends, product filtering, and customer intake layouts.",
+      "status": "E-Commerce · frontend draft",
+      "previewImage": "content/images/optimized/fashion-store-preview.webp",
+      "url": "projects/fashion-store/index.html",
+      "linkLabel": "Open project"
+    },
+    {
+      "title": "Hotspot Wi-Fi",
+      "description": "A responsive RouterOS captive-portal concept for voucher sign-in, user bandwidth limits, and customer network support.",
+      "status": "Network access · local preview",
+      "previewImage": "content/images/optimized/hotspot-wifi.webp",
+      "url": "projects/hotspot-website/login.html",
+      "linkLabel": "Open project"
+    },
+    {
+      "title": "Matrix Movies Shop",
+      "description": "A genre-based film and television catalogue prototype with manually curated release news and order enquiries.",
+      "status": "Entertainment · catalog prototype",
+      "url": "projects/movie-shop/index.html",
+      "linkLabel": "Open project"
+    },
+    {
+      "title": "SchoolEval",
+      "description": "A Flutter evaluation application with a local development API.",
+      "status": "Education technology · local mobile app",
+      "previewImage": "content/images/optimized/school-eval.webp",
+      "url": "",
+      "linkLabel": "Offline Prototype"
+    },
+    {
+      "title": "AgriVal",
+      "description": "An agriculture evaluation application with a Flutter client and a local Flask API.",
+      "status": "Agriculture technology · local mobile app",
+      "previewImage": "content/images/agrival 2 image.jpg",
+      "url": "",
+      "linkLabel": "Offline Prototype"
+    },
+    {
+      "title": "Library Management",
+      "description": "A Windows library administration software system built for book logging and asset compliance tracking.",
+      "status": "Information management · desktop build",
+      "previewImage": "content/images/library management.jpg",
+      "url": "",
+      "linkLabel": "Offline Prototype"
+    }
+  ],
+  "fieldPractice": [
+    {
+      "title": "CCTV System Engineering & IP Grids",
+      "category": "Infrastructure",
+      "image": "content/images/CCTV setup.jpg"
+    },
+    {
+      "title": "Cisco Router Access Nodes Configuration",
+      "category": "Networking",
+      "image": "content/images/network and Wi-Fi support.jpg"
+    },
+    {
+      "title": "ICT Frontdesk & Corporate System Support",
+      "category": "Operations",
+      "image": "content/images/computer and software maintenance.jpg"
+    },
+    {
+      "title": "Outside Operations & Event Catering Logistics",
+      "category": "Fieldwork",
+      "image": "content/images/catering-ops.jpg"
+    }
+  ],
+  "commercialServices": [
+    {
+      "serviceName": "Custom Full-Stack Web Architecture Development",
+      "tier": "Websites & software",
+      "rate": "Quotation after scope review",
+      "inclusion": "Plan and build responsive websites, practical business tools, and custom application features around a client's needs.",
+      "image": "content/images/custom full stack web architecture development.jpg"
+    },
+    {
+      "serviceName": "Hikvision Products & CCTV Setup",
+      "tier": "Security systems",
+      "rate": "Confirm model and installation scope for a quotation",
+      "inclusion": "Manual sales enquiries for Hikvision products, with CCTV installation support, configuration, and troubleshooting discussed case by case.",
+      "image": "content/images/hikvision products.jpg"
+    },
+    {
+      "serviceName": "Computer & Software Support",
+      "tier": "Setup & maintenance",
+      "rate": "Quotation after assessment",
+      "inclusion": "Operating-system and application setup, updates, troubleshooting, and routine maintenance for supported computers.",
+      "image": "content/images/computer and software maintenance.jpg"
+    },
+    {
+      "serviceName": "Electronic Media Repair",
+      "tier": "Device repair",
+      "rate": "Assessment and repair quotation on request",
+      "inclusion": "Initial fault checks and repair enquiries for electronic media devices. Repair options are confirmed after the device and issue are assessed.",
+      "image": "content/images/optimized/electronic-media-repair.webp"
+    },
+    {
+      "serviceName": "Ex-UK Laptop Sales",
+      "tier": "Laptops & accessories",
+      "rate": "Confirm current stock and price before purchase",
+      "inclusion": "Ask about available UK-imported laptops, specifications, condition, and pricing before purchase.",
+      "image": "content/images/optimized/ex-uk-laptops.webp"
+    },
+    {
+      "serviceName": "Network & Wi-Fi Support",
+      "tier": "Connectivity",
+      "rate": "Quotation after scope review",
+      "inclusion": "Router setup, Wi-Fi troubleshooting, and small-office connectivity support based on the equipment and site requirements.",
+      "image": "content/images/network and Wi-Fi support.jpg"
+    }
+  ],
+  "technicalServices": [
+    {
+      "title": "Electronic media repair",
+      "category": "Repair & maintenance",
+      "description": "Initial fault checks and repair support for electronic media devices. Share the device type and issue to discuss assessment and next steps.",
+      "image": "content/images/electronic media repair.jpg"
+    },
+    {
+      "title": "Ex-UK laptop sales",
+      "category": "Computers",
+      "description": "Enquire about UK-imported laptops, available models, specifications, device condition, and current pricing. Confirm stock before arranging a purchase.",
+      "image": "content/images/ex -UK laptops sales.jpg"
+    },
+    {
+      "title": "Hikvision product sales",
+      "category": "CCTV & security",
+      "description": "Manual product enquiries for Hikvision cameras and related equipment. Confirm the model, availability, and price directly before purchase.",
+      "image": "content/images/hikvision products.jpg"
+    },
+    {
+      "title": "CCTV, alarm & electric-fence support",
+      "category": "Security systems",
+      "description": "Installation support, setup, configuration, and maintenance enquiries for CCTV, alarm systems, and electric security fencing.",
+      "image": "content/images/CCTV setup.jpg"
+    },
+    {
+      "title": "Computer setup & software maintenance",
+      "category": "Computer support",
+      "description": "Operating-system and application setup, troubleshooting, updates, and general maintenance for supported computers and devices.",
+      "image": "content/images/computer and software maintenance.jpg"
+    }
+  ],
+  "certificates": [
+    {
+      "title": "Surveillance Hardware & Network Integration",
+      "issuer": "Hikvision Ltd"
+    },
+    {
+      "title": "Network Access Infrastructure Basics",
+      "issuer": "Cisco Networking Academy",
+      "image": "content/images/networking basics.png"
+    },
+    {
+      "title": "JavaScript Essentials",
+      "issuer": "Cisco Networking Academy",
+      "image": "content/images/javascript-essentials-1.png"
+    },
+    {
+      "title": "Introduction to IoT",
+      "issuer": "Cisco Networking Academy",
+      "image": "content/images/Introduction to IoT.png"
+    },
+    {
+      "title": "Introduction to Cybersecurity",
+      "issuer": "Cisco Networking Academy",
+      "image": "content/images/introduction to cyber security.png"
+    }
+  ],
+  "contactLinks": [
+    {
+      "label": "WhatsApp Call / Text",
+      "description": "Direct chat at +254 740 251 969",
+      "url": "https://wa.me/254740251969"
+    },
+    {
+      "label": "GitHub Ecosystem",
+      "description": "Active product code repositories, experiments",
+      "url": "https://github.com/kolombosixpoint-ctrl"
+    },
+    {
+      "label": "LinkedIn Network",
+      "description": "Connect for infrastructure contracts",
+      "url": "https://www.linkedin.com/in/collins-muli-0223983b3"
+    },
+    {
+      "label": "Email Dispatch",
+      "description": "Reach out for technical collaboration",
+      "url": "mailto:collinsicon913@gmail.com"
+    }
+  ]
+}

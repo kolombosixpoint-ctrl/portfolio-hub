@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="theme-color" content="#075c5e">
+        <meta name="description" content="Fast, reliable hotspot access. Choose a package or connect with your voucher.">
+        <title>Hotspot Wi-Fi | Connect</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="topline">FAST LOCAL WI-FI <span aria-hidden="true">·</span> VOUCHER ACCESS AVAILABLE</div>
+        <div class="page">
+            <header class="site-head">
+                <div class="brand"><span class="brand-icon" aria-hidden="true">⌁</span><span>HOTSPOT<span style="display:block;color:#667783;font-size:9px;letter-spacing:.12em">STAY CONNECTED</span></span></div>
+                <div class="status"><span class="status-dot" aria-hidden="true"></span> Network access portal</div>
+            </header>
+
+            <main>
+                <section class="hero" aria-labelledby="hero-title">
+                    <div class="hero-copy">
+                        <p class="kicker">A good connection starts here</p>
+                        <h1 id="hero-title">Your next connection is one tap away.</h1>
+                        <p>Use your access voucher to get online, or choose a package and request a voucher from our support team.</p>
+                        <div class="hero-actions">
+                            <a class="button" href="#connect">Connect with voucher</a>
+                            <a class="button secondary" href="#packages">View packages</a>
+                        </div>
+                    </div>
+                    <div class="hero-image-wrap">
+                        <img class="hero-image" src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&amp;fit=crop&amp;w=900&amp;q=80" alt="Wireless router providing a local Wi-Fi connection">
+                    </div>
+                </section>
+
+                <section id="packages" aria-labelledby="packages-title">
+                    <div class="section-heading"><h2 id="packages-title">Choose your access</h2><p>Request a voucher for your preferred duration.</p></div>
+                    <div class="packages">
+                        <article class="package">
+                            <span class="package-label">Quick session</span>
+                            <h3>1 hour</h3><p class="price">KES 10</p>
+                            <p>Good for messages, browsing, and quick tasks.</p>
+                            <a class="button package-link" href="https://wa.me/254740251969?text=Hello%2C%20I%20would%20like%20a%201-hour%20hotspot%20voucher%20for%20KES%2010.%20Please%20share%20the%20payment%20steps." target="_blank" rel="noreferrer">Request 1-hour voucher</a>
+                        </article>
+                        <article class="package featured">
+                            <span class="package-label">Popular choice</span>
+                            <h3>24 hours</h3><p class="price">KES 50</p>
+                            <p>Stay online through the day for study and work.</p>
+                            <a class="button package-link" href="https://wa.me/254740251969?text=Hello%2C%20I%20would%20like%20a%2024-hour%20hotspot%20voucher%20for%20KES%2050.%20Please%20share%20the%20payment%20steps." target="_blank" rel="noreferrer">Request 24-hour voucher</a>
+                        </article>
+                        <article class="package">
+                            <span class="package-label">Long stay</span>
+                            <h3>7 days</h3><p class="price">KES 200</p>
+                            <p>A full week of access for regular hotspot use.</p>
+                            <a class="button package-link" href="https://wa.me/254740251969?text=Hello%2C%20I%20would%20like%20a%207-day%20hotspot%20voucher%20for%20KES%20200.%20Please%20share%20the%20payment%20steps." target="_blank" rel="noreferrer">Request 7-day voucher</a>
+                        </article>
+                    </div>
+                </section>
+
+                <section class="connect-grid" id="connect" aria-label="Connect and support">
+                    <article class="connect-card">
+                        <h2>Have a voucher?</h2>
+                        <p>Enter the voucher username provided by the hotspot operator.</p>
+                        <form action="/login" method="post" id="voucher-form">
+                            <div class="form-row">
+                                <input type="text" name="username" id="voucher-code" placeholder="Enter voucher code" autocomplete="username" required>
+                                <input type="hidden" name="password" value="">
+                                <button type="submit" class="button">Connect</button>
+                            </div>
+                            <p class="helper" id="voucher-help" role="status">Use the code exactly as it appears on your voucher.</p>
+                        </form>
+                    </article>
+                    <article class="connect-card">
+                        <h2>How to get online</h2>
+                        <ol class="steps">
+                            <li>Choose a package and message support to request a voucher.</li>
+                            <li>Enter the voucher code in the connection form.</li>
+                            <li>Tap Connect and wait for the hotspot to authenticate you.</li>
+                        </ol>
+                    </article>
+                </section>
+
+                <section class="support-strip">
+                    <p><strong>Need a hand?</strong> Contact the hotspot support team to request access or troubleshoot a voucher.</p>
+                    <div class="support-actions">
+                        <a href="https://wa.me/254740251969" target="_blank" rel="noreferrer">WhatsApp support</a>
+                        <a href="tel:+254740251969">Call 0740 251 969</a>
+                    </div>
+                </section>
+            </main>
+            <footer>Hotspot access portal <span aria-hidden="true">·</span> Package prices are provided by the local operator.</footer>
+        </div>
+        <script src="hotspot.js"></script>
+    </body>
+</html>

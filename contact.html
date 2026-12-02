@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Contact Collins Muli Wambua about software, technical support, and services.">
+  <title>Contact | Tankload Websites</title>
+  <link rel="stylesheet" href="site-pages.css">
+  <script src="portfolio.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="page-container site-nav">
+      <a class="site-brand" href="index.html">TANKLOAD WEBSITES</a>
+      <nav class="site-nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="projects.html">Projects</a>
+        <a href="services.html">Services</a><a href="technical.html">Technical work</a>
+        <a href="about.html">About &amp; CV</a><a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="page-container">
+    <section class="page-intro">
+      <p class="eyebrow">Nairobi, Kenya</p>
+      <h1>Contact</h1>
+      <p>Tell me what you need. I’ll prepare an email draft for you to review and send, or you can contact me directly on WhatsApp.</p>
+    </section>
+    <section class="contact-section" aria-label="Contact options">
+      <p id="contact-enquiry" class="enquiry-context" hidden></p>
+      <form class="enquiry-form" id="enquiry-form">
+        <h2>Send a project or service enquiry</h2>
+        <p>Your details stay in this page until you choose to open your email app. Nothing is sent or stored by this website.</p>
+        <div class="enquiry-fields">
+          <div class="enquiry-field">
+            <label for="enquiry-name">Your name</label>
+            <input id="enquiry-name" name="name" type="text" autocomplete="name" minlength="2" maxlength="100" required />
+          </div>
+          <div class="enquiry-field">
+            <label for="enquiry-email">Your email</label>
+            <input id="enquiry-email" name="email" type="email" autocomplete="email" maxlength="254" required />
+          </div>
+          <div class="enquiry-field enquiry-field-wide">
+            <label for="enquiry-service">Service or project</label>
+            <input id="enquiry-service" name="service" type="text" maxlength="160" placeholder="e.g. Website development or laptop support" required />
+          </div>
+          <div class="enquiry-field enquiry-field-wide">
+            <label for="enquiry-details">How can I help?</label>
+            <textarea id="enquiry-details" name="details" rows="5" maxlength="3000" required></textarea>
+          </div>
+        </div>
+        <button class="enquiry-submit" type="submit">Prepare email enquiry</button>
+        <p class="enquiry-status" id="enquiry-status" role="status" aria-live="polite"></p>
+      </form>
+      <div id="portfolio-contact-links" class="contact-grid">
+        <p class="empty-state">Loading contact options…</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="page-container">Tankload Websites · A digital services brand of Kolombo Enterprise · Nairobi, Kenya</div></footer>
+</body>
+</html>

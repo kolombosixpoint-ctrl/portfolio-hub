@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="CV and professional profile for Collins Muli Wambua.">
-<title>About & CV | Collins Muli Wambua</title>
+<title>About & CV | Tankload Websites</title>
+<script src="portfolio.js" defer></script>
 <style>
 :root { --ink:#13211d; --deep:#0b1d19; --green:#174c3c; --mint:#4ee2a2; --coral:#c45a3d; --gold:#e0a12b; --paper:#f2f5f1; --white:#fff; --muted:#62716a; --line:#dce5dc; font-family:"Trebuchet MS","Segoe UI",sans-serif; }
 * { box-sizing:border-box; }
@@ -14,6 +15,9 @@ a { color:inherit; }
 .container { width:min(1100px,calc(100% - 36px)); margin:0 auto; }
 header { position:sticky; top:0; z-index:5; border-bottom:1px solid var(--line); background:rgba(242,245,241,.95); backdrop-filter:blur(10px); }
 .nav { display:flex; justify-content:space-between; align-items:center; min-height:66px; gap:20px; }
+.nav-links { display:flex; flex-wrap:wrap; gap:8px 14px; color:var(--muted); font-size:12px; }
+.nav-links a { text-decoration:none; }
+.nav-links a:hover { color:var(--green); }
 .brand { color:var(--green); font-weight:800; letter-spacing:.1em; text-decoration:none; }
 .nav a:last-child { color:var(--green); font-size:13px; font-weight:700; text-decoration:none; }
 .hero { padding:66px 0 54px; color:#f4f8f5; background:linear-gradient(115deg,var(--deep) 0 64%,var(--green) 64% 100%); }
@@ -46,6 +50,10 @@ section { margin-bottom:32px; }
 .timeline-date { color:var(--coral); font-size:11px; font-weight:800; text-transform:uppercase; }
 .timeline-item h3 { margin:0 0 5px; font-family:Georgia,serif; font-size:19px; font-weight:400; }
 .timeline-item p { margin:0; color:var(--muted); font-size:13px; line-height:1.75; }
+.education-certificate { max-width:260px; margin:18px 0 0 210px; padding:8px; border:1px solid var(--line); background:var(--white); }
+.education-certificate img { display:block; width:100%; height:auto; }
+.education-certificate figcaption { padding-top:7px; color:var(--muted); font-size:11px; }
+.skill[id], .certificate-card[id] { scroll-margin-top:82px; }
 .reference-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; padding-top:18px; }
 .reference { display:flex; flex-direction:column; min-height:206px; border:1px solid var(--line); background:var(--white); }
 .reference-image { display:grid; min-height:88px; place-items:center; overflow:hidden; background:var(--green); color:#fff; }
@@ -55,16 +63,29 @@ section { margin-bottom:32px; }
 .reference-copy h3 { margin:0 0 6px; font-size:14px; }
 .reference-copy p { margin:0; color:var(--muted); font-size:12px; line-height:1.6; }
 .reference-copy a { display:inline-block; margin-top:10px; color:var(--green); font-size:11px; font-weight:700; }
+.certificate-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; padding-top:18px; }
+.certificate-card { overflow:hidden; border:1px solid var(--line); background:var(--white); }
+.certificate-image { display:grid; height:150px; place-items:center; overflow:hidden; background:linear-gradient(135deg,var(--green),var(--deep)); }
+.certificate-image img { width:100%; height:100%; object-fit:contain; }
+.certificate-card h3 { margin:13px 15px 4px; color:var(--green); font-size:14px; }
+.certificate-card p { margin:0 15px 15px; color:var(--muted); font-size:12px; }
 .privacy-note { margin-top:14px; color:var(--muted); font-size:11px; line-height:1.6; }
 footer { padding:22px 0; border-top:1px solid var(--line); color:var(--muted); font-size:11px; }
-@media(max-width:780px) { .hero-inner { grid-template-columns:1fr; align-items:start; } .skill-grid,.reference-grid { grid-template-columns:1fr; } .profile-grid { grid-template-columns:1fr; gap:6px; } }
-@media(max-width:560px) { .container { width:min(100% - 28px,1100px); } .hero { padding:48px 0 38px; background:linear-gradient(150deg,var(--deep) 0 76%,var(--green) 76% 100%); } .nav { min-height:58px; } .timeline-item { grid-template-columns:1fr; gap:7px; } .section-head h2 { font-size:23px; } }
+@media(max-width:780px) { .hero-inner { grid-template-columns:1fr; align-items:start; } .skill-grid,.reference-grid,.certificate-grid { grid-template-columns:1fr; } .profile-grid { grid-template-columns:1fr; gap:6px; } }
+@media(max-width:560px) { .container { width:min(100% - 28px,1100px); } .hero { padding:48px 0 38px; background:linear-gradient(150deg,var(--deep) 0 76%,var(--green) 76% 100%); } .nav { min-height:58px; } .timeline-item { grid-template-columns:1fr; gap:7px; } .education-certificate { margin-left:0; } .section-head h2 { font-size:23px; } }
 @media print { body { background:#fff; } header,.hero-actions,footer { display:none; } .hero { padding:15px 0; background:#fff; color:#111; } .hero-summary,.kicker { color:#333; } main { padding:8px 0; } .container { width:100%; } section { break-inside:avoid; margin-bottom:18px; } .skill,.reference { break-inside:avoid; } a { color:inherit; text-decoration:none; } }
+
 </style>
 </head>
 <body>
 <header>
-  <div class="container nav"><a class="brand" href="index.html">KOLOMBO PORTFOLIO</a><a href="index.html#projects">Back to projects</a></div>
+  <div class="container nav">
+    <a class="brand" href="index.html">TANKLOAD WEBSITES</a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="projects.html">Projects</a><a href="services.html">Services</a>
+      <a href="technical.html">Technical work</a><a href="about.html" aria-current="page">About &amp; CV</a><a href="contact.html">Contact</a>
+    </nav>
+  </div>
 </header>
 <section class="hero">
   <div class="container hero-inner">
@@ -101,6 +122,14 @@ footer { padding:22px 0; border-top:1px solid var(--line); color:var(--muted); f
       <article class="skill"><h3>CCTV systems</h3><p>Camera sales, installation support, maintenance, and configuration.</p></article>
       <article class="skill"><h3>Alarm systems</h3><p>Security alarm setup, system configuration, and maintenance support.</p></article>
       <article class="skill"><h3>Electric security fencing</h3><p>Security wire-fence installation, configuration, and service support.</p></article>
+      <article class="skill"><h3>Physical, technical and software maintenance</h3><p>windows software and other programmable installations, technical repair, configuration, and service support of different varieties of technical devices.</p></article>
+    </div>
+  </section>
+
+  <section id="professional-strengths">
+    <div class="section-head"><h2>Professional Strengths</h2><span>Technical &amp; workplace capabilities</span></div>
+    <div class="skill-grid" id="profile-skills-grid">
+      <p class="privacy-note">Loading professional strengths…</p>
     </div>
   </section>
 
@@ -115,14 +144,16 @@ footer { padding:22px 0; border-top:1px solid var(--line); color:var(--muted); f
   </section>
 
   <section id="education">
-    <div class="section-head"><h2>Education & Certifications</h2><span>Academic record</span></div>
+    <div class="section-head"><h2>Education</h2><span>Academic record</span></div>
     <div class="timeline">
       <article class="timeline-item"><div class="timeline-date">August 2026</div><div><h3>Bachelor of Business Information Technology · Second Class Honours</h3><p>Murang’a University of Technology. Focus areas: Business Intelligence Analytics, Relational Database Systems, and Enterprise Architecture.</p></div></article>
-      <article class="timeline-item"><div class="timeline-date">August 2025</div><div><h3>Surveillance Hardware & Network Integration</h3><p>Hikvision Ltd certification.</p></div></article>
-      <article class="timeline-item"><div class="timeline-date">January 2025</div><div><h3>Network Access Infrastructure Basics</h3><p>Cisco Networking Academy certification.</p></div></article>
     </div>
+    <figure class="education-certificate"><img src="content/images/bachelor certificate.png" alt="Bachelor of Business Information Technology certificate"><figcaption>Murang’a University of Technology · Bachelor of Business Information Technology</figcaption></figure>
   </section>
-
+  <section id="certifications">
+    <div class="section-head"><h2>Certificates</h2><span>Credentials</span></div>
+    <div class="certificate-grid" id="certificate-grid"><p class="privacy-note">Loading certificates…</p></div>
+  </section>
   <section id="projects">
     <div class="section-head"><h2>Technical Projects</h2><span>Applied engineering</span></div>
     <div class="skill-grid">
@@ -135,14 +166,14 @@ footer { padding:22px 0; border-top:1px solid var(--line); color:var(--muted); f
   <section id="references">
     <div class="section-head"><h2>Professional References</h2><span>Institutions shown separately</span></div>
     <div class="reference-grid">
-      <article class="reference"><div class="reference-image"><img src="https://mut.ac.ke/wp-content/uploads/2024/01/SCIT-1.jpg" alt="Murang’a University of Technology School of Computing and Information Technology" loading="lazy"></div><div class="reference-copy"><h3>Dr. Kevin Agina</h3><p>Lecturer & Assistant COD, Department of Computing and IT<br>Murang’a University of Technology</p><a href="https://mut.ac.ke" target="_blank" rel="noreferrer">Institution website</a></div></article>
+      <article class="reference"><div class="reference-image"><strong>MUT · REFERENCE</strong></div><div class="reference-copy"><h3>Dr. Kevin Agina</h3><p>Lecturer & Assistant COD, Department of Computing and IT<br>Murang’a University of Technology</p><a href="https://mut.ac.ke" target="_blank" rel="noopener noreferrer">Institution website</a></div></article>
       <article class="reference"><div class="reference-image"><strong>VIS · NAIROBI</strong></div><div class="reference-copy"><h3>Mr. Charles Ondieki</h3><p>Group Team Leader<br>Visionary International School, Nairobi</p><span class="privacy-note">Contact details available on request.</span></div></article>
       <article class="reference"><div class="reference-image"><strong>VISIONARY · NAIROBI</strong></div><div class="reference-copy"><h3>Mr. Joseph Peter Wambua</h3><p>Teacher & Team Leader<br>Visionary International School, Nairobi</p><span class="privacy-note">Contact details available on request.</span></div></article>
-      <article class="reference"><div class="reference-image"><strong>EMOJI · TECHNOLOGIES</strong></div><div class="reference-copy"><h3>Industrial Attachment Office</h3><p>Emoji Technologies / Apollo Tech KE</p><a href="https://apollotechke.co.ke" target="_blank" rel="noreferrer">Institution website</a></div></article>
+      <article class="reference"><div class="reference-image"><strong>EMOJI · TECHNOLOGIES</strong></div><div class="reference-copy"><h3>Industrial Attachment Office</h3><p>Emoji Technologies / Apollo Tech KE</p><a href="https://apollotechke.co.ke" target="_blank" rel="noopener noreferrer">Institution website</a></div></article>
     </div>
     <p class="privacy-note">Reference phone numbers and email addresses are not displayed publicly. Please confirm referees’ consent before adding their direct contact details or official logo files.</p>
   </section>
 </main>
-<footer><div class="container">Collins Muli Wambua · Nairobi, Kenya · <a href="mailto:collinsicon913@gmail.com">collinsicon913@gmail.com</a></div></footer>
+<footer><div class="container">Tankload Websites · A digital services brand of Kolombo Enterprise · Nairobi, Kenya</div></footer>
 </body>
 </html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111116">
+  <meta name="description" content="Browse a film and series catalogue demo. Listings, orders, and downloads depend on distribution rights.">
+  <title>ReelShelf | Film &amp; Series Shop</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="ReelShelf home"><span aria-hidden="true">R</span> ReelShelf</a>
+    <nav aria-label="Main navigation">
+      <a href="#catalogue">Catalogue</a>
+      <a href="#new-arrivals">What's new</a>
+      <a href="#how-it-works">How ordering works</a>
+    </nav>
+    <a class="cart-link" href="#selection">My selection <span id="selection-count">0</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">FILMS · SERIES · TELEVISION</p>
+        <h1>Find your next<br><span>favourite story.</span></h1>
+        <p>Browse by genre, explore new releases, and request titles from the shop.</p>
+        <a class="button button-light" href="#catalogue">Explore the catalogue</a>
+      </div>
+      <div class="hero-stamp" aria-hidden="true"><span>GOOD<br>STORIES<br>LIVE HERE</span></div>
+    </section>
+
+    <section class="notice" aria-labelledby="rights-note-heading">
+      <strong id="rights-note-heading">A note about film rights</strong>
+      <p>This catalogue demo uses fictional sample entries. A real shop must list only titles it is authorised to sell or distribute. Paid downloads, streaming, and delivery are not enabled in this demo.</p>
+    </section>
+
+    <section class="catalogue section" id="catalogue">
+      <div class="section-heading">
+        <div><p class="eyebrow">PICK YOUR MOOD</p><h2>Browse the catalogue</h2></div>
+        <label class="search-box"><span class="sr-only">Search titles</span><input id="search" type="search" placeholder="Search title or story…" autocomplete="off"></label>
+      </div>
+      <div class="filters" id="genre-filters" aria-label="Filter by genre"></div>
+      <div class="catalogue-tools">
+        <p id="results-count" aria-live="polite">Loading titles…</p>
+        <label>Sort
+          <select id="sort">
+            <option value="featured">Featured</option>
+            <option value="title">Title A–Z</option>
+            <option value="newest">Newest release</option>
+          </select>
+        </label>
+      </div>
+      <div class="title-grid" id="title-grid" aria-live="polite">
+        <p class="empty-state">Loading the catalogue…</p>
+      </div>
+    </section>
+
+    <section class="news section" id="new-arrivals">
+      <div class="section-heading">
+        <div><p class="eyebrow">UPDATED BY THE SHOP</p><h2>What's new</h2></div>
+        <p class="section-summary">Release dates and news are added by the shop team and should link to official sources.</p>
+      </div>
+      <div class="news-grid" id="news-grid" aria-live="polite">
+        <p class="empty-state">Loading updates…</p>
+      </div>
+    </section>
+
+    <section class="selection section" id="selection">
+      <div class="section-heading">
+        <div><p class="eyebrow">YOUR SHORTLIST</p><h2>My selection</h2></div>
+        <button class="text-button" id="clear-selection" type="button">Clear selection</button>
+      </div>
+      <div id="selection-list"><p class="empty-state">Your selection is empty. Add a licensed title from the catalogue.</p></div>
+      <div class="order-actions">
+        <p id="order-status" role="status">Order enquiries are sent to the shop for manual follow-up. No online payment is collected here.</p>
+        <div class="order-buttons">
+          <button class="button button-primary" id="request-order" type="button" disabled>Request an order</button>
+          <button class="button button-outline" id="copy-selection" type="button" disabled>Copy selection details</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="how section" id="how-it-works">
+      <p class="eyebrow">CLEAR EXPECTATIONS</p>
+      <h2>Browse first.<br>Confirm the details.</h2>
+      <div class="steps">
+        <article><span>01</span><h3>Choose a title</h3><p>Filter by genre or format and add licensed titles to your selection.</p></article>
+        <article><span>02</span><h3>Send an enquiry</h3><p>The shop confirms availability, format, price, and lawful delivery options.</p></article>
+        <article><span>03</span><h3>Receive safely</h3><p>Download links must be issued only for titles the shop has permission to distribute.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home"><span aria-hidden="true">R</span> ReelShelf</a>
+    <p>Independent film shop · Catalogue preview</p>
+    <p><a href="README.md">Shop setup and publishing notes</a></p>
+  </footer>
+</body>
+</html>

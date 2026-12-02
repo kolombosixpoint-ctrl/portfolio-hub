@@ -1,0 +1,103 @@
+content:
+  - name: portfolio
+    label: Portfolio content
+    type: file
+    path: content/site.json
+    format: json
+    fields:
+      - name: name
+        label: Display name
+        type: string
+        required: true
+      - name: tagline
+        label: Tagline
+        type: string
+      - name: intro
+        label: Introduction
+        type: text
+      - name: focus
+        label: Focus
+        type: string
+      - name: strengths
+        label: Strengths
+        type: string
+      - name: goal
+        label: Current goal
+        type: string
+      - name: projects
+        label: Projects
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: title
+            label: Project name
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: text
+          - name: status
+            label: Project status
+            type: string
+          - name: url
+            label: Public HTTPS project link
+            type: string
+          - name: linkLabel
+            label: Link button text
+            type: string
+          - name: previewImage
+            label: Preview image path
+            type: string
+      - name: fieldPractice
+        label: Field practice gallery
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: title
+            label: Item title
+            type: string
+            required: true
+          - name: category
+            label: Category
+            type: string
+          - name: image
+            label: Image path
+            type: string
+      - name: commercialServices
+        label: Services and rates
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: serviceName
+            label: Service name
+            type: string
+            required: true
+          - name: tier
+            label: Service category
+            type: string
+          - name: rate
+            label: Rate
+            type: string
+          - name: inclusion
+            label: What's included
+            type: text
+      - name: contactLinks
+        label: Contact and professional links
+        type: object
+        list:
+          collapsible: true
+        fields:
+          - name: label
+            label: Link name
+            type: string
+            required: true
+          - name: description
+            label: Description
+            type: string
+          - name: url
+            label: URL
+            type: string
+            required: true

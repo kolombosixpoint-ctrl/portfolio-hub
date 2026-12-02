@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#174c3c">
+  <title>Kolombo Market | Branch overview</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#overview" aria-label="Kolombo Market overview">
+        <span class="brand-mark">K</span>
+        <span><strong>Kolombo</strong><small>MARKET SYSTEM</small></span>
+      </a>
+
+      <div class="side-label">OPERATIONS</div>
+      <nav class="navigation" aria-label="Main navigation">
+        <a class="nav-link active" href="#overview" aria-current="page"><span class="nav-code">01</span>Overview</a>
+        <a class="nav-link" href="#sales-panel"><span class="nav-code">02</span>Sales</a>
+        <a class="nav-link" href="#stock-panel"><span class="nav-code">03</span>Inventory</a>
+        <a class="nav-link" href="#products-metric"><span class="nav-code">04</span>Products</a>
+        <a class="nav-link" href="#branches-picker"><span class="nav-code">05</span>Branches</a>
+        <a class="nav-link" href="#insights"><span class="nav-code">06</span>Reports</a>
+      </nav>
+
+      <div class="sidebar-foot">
+        <span class="status-dot"></span>
+        <span>Local prototype<small>No live store data</small></span>
+      </div>
+    </aside>
+
+    <main id="overview" class="main-content">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">MULTI-BRANCH RETAIL</p>
+          <h1>Branch overview</h1>
+        </div>
+        <div class="topbar-tools">
+          <label class="branch-picker" id="branches-picker" for="branch-select">
+            <span>VIEWING BRANCH</span>
+            <select id="branch-select" aria-label="Select a demo branch">
+              <option value="westlands">Westlands</option>
+              <option value="nakuru">Nakuru</option>
+              <option value="kisumu">Kisumu</option>
+            </select>
+          </label>
+          <div class="date-stamp"><span id="today-weekday"></span><span id="today-date"></span></div>
+        </div>
+      </header>
+
+      <div class="prototype-banner" role="note">
+        <strong>DESIGN PROTOTYPE</strong>
+        <span>All figures below are sample data. Sales and stock are not connected to a database.</span>
+      </div>
+
+      <section class="metrics" aria-label="Branch summary">
+        <article class="metric metric-sales">
+          <p>SALES TODAY</p>
+          <strong id="sales-total">KES 184,250</strong>
+          <span id="sales-change">Across 126 transactions</span>
+        </article>
+        <article class="metric metric-stock">
+          <p>LOW-STOCK ITEMS</p>
+          <strong id="low-stock">08</strong>
+          <span>Reorder review needed</span>
+        </article>
+        <article class="metric metric-products" id="products-metric">
+          <p>ACTIVE PRODUCTS</p>
+          <strong id="active-products">1,240</strong>
+          <span>Available in this branch</span>
+        </article>
+        <article class="metric metric-branches">
+          <p>BRANCHES IN DEMO</p>
+          <strong>03</strong>
+          <span>Sample locations only</span>
+        </article>
+      </section>
+
+      <section class="insight-grid" id="insights" aria-label="Operational highlights">
+        <article class="panel insight-card">
+          <div class="panel-heading">
+            <div><p class="eyebrow">TOP CATEGORY</p><h2>Best seller</h2></div>
+          </div>
+          <div class="insight-body">
+            <strong id="top-category">Fresh produce</strong>
+            <span id="top-category-value">KES 39,880</span>
+          </div>
+        </article>
+
+        <article class="panel insight-card">
+          <div class="panel-heading">
+            <div><p class="eyebrow">BASKET SIZE</p><h2>Average order</h2></div>
+          </div>
+          <div class="insight-body">
+            <strong id="avg-basket">KES 1,625</strong>
+            <span>Per transaction</span>
+          </div>
+        </article>
+
+        <article class="panel insight-card">
+          <div class="panel-heading">
+            <div><p class="eyebrow">FULFILLMENT</p><h2>On-time rate</h2></div>
+          </div>
+          <div class="insight-body">
+            <strong id="fulfillment-rate">96%</strong>
+            <span>Orders completed</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <div class="panel sales-panel" id="sales-panel">
+          <div class="panel-heading">
+            <div><p class="eyebrow">LATEST ACTIVITY</p><h2>Recent sales</h2></div>
+            <span class="small-note">Demo records</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>REFERENCE</th><th>TIME</th><th>STAFF</th><th class="align-right">TOTAL</th></tr></thead>
+              <tbody id="sales-rows"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="panel stock-panel" id="stock-panel">
+          <div class="panel-heading">
+            <div><p class="eyebrow">ATTENTION</p><h2>Reorder watch</h2></div>
+            <span class="count-badge" id="watch-count">08</span>
+          </div>
+          <p class="panel-intro">Sample items nearing their reorder level at <strong id="branch-name">Westlands</strong>.</p>
+          <ul class="stock-list" id="stock-list"></ul>
+          <p class="footnote">Quantities are illustrative, not live stock.</p>
+        </aside>
+      </section>
+
+      <footer class="page-footer">
+        <span>KOLOMBO MARKET SYSTEM</span>
+        <span>Prototype 0.1 <i></i> Data stored in this page only</span>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

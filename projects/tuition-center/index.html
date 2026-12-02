@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StudyFlow Classroom</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand-block">
+          <div class="brand-mark">S</div>
+          <div>
+            <div class="brand-name">StudyFlow</div>
+            <div class="brand-sub">Tuition classroom</div>
+          </div>
+        </div>
+
+        <div class="section-label">Classroom</div>
+        <div class="class-card active">
+          <div class="class-title">Physics 101</div>
+          <div class="class-meta">Mon · 5:00 PM</div>
+        </div>
+
+        <div class="section-label">Students</div>
+        <ul class="student-list">
+          <li><span class="dot online"></span>Sarah M.</li>
+          <li><span class="dot online"></span>Kenji T.</li>
+          <li><span class="dot away"></span>Grace L.</li>
+          <li><span class="dot online"></span>David B.</li>
+          <li><span class="dot away"></span>Amira K.</li>
+        </ul>
+
+        <div class="quick-actions">
+          <button>Join Quiz</button>
+          <button class="secondary">Share Notes</button>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div>
+            <div class="eyebrow">Live lesson</div>
+            <h1>Understanding Motion and Forces</h1>
+          </div>
+
+          <div class="topbar-actions">
+            <span class="live-pill"><span class="pulse"></span> Live</span>
+            <button class="ghost">Invite</button>
+          </div>
+        </header>
+
+        <section class="board-area">
+          <div class="board-toolbar">
+            <button class="tool active">Pen</button>
+            <button class="tool">Highlighter</button>
+            <button class="tool">Text</button>
+            <button class="tool">Erase</button>
+            <button class="tool accent">Save</button>
+          </div>
+
+          <div class="board-wrap">
+            <canvas id="whiteboard" width="900" height="480"></canvas>
+          </div>
+        </section>
+
+        <section class="bottom-strip">
+          <div class="lesson-card">
+            <span class="label">Objective</span>
+            <strong>Explain Newton's laws using examples.</strong>
+          </div>
+          <div class="lesson-card">
+            <span class="label">Next task</span>
+            <strong>Group activity: 5 motion questions</strong>
+          </div>
+          <div class="lesson-card">
+            <span class="label">Attendance</span>
+            <strong>18 / 20 present</strong>
+          </div>
+        </section>
+      </main>
+
+      <aside class="chat-panel">
+        <div class="chat-header">
+          <h2>Class chat</h2>
+          <span>24 online</span>
+        </div>
+
+        <div class="message-list">
+          <div class="message incoming">
+            <div class="author">Kenji</div>
+            <div class="bubble">Can we do one more example on gravity?</div>
+          </div>
+
+          <div class="message outgoing">
+            <div class="author">Teacher</div>
+            <div class="bubble">Yes. Let's compare gravity and normal force.</div>
+          </div>
+
+          <div class="message incoming">
+            <div class="author">Sarah</div>
+            <div class="bubble">I understand the first law now.</div>
+          </div>
+
+          <div class="message incoming">
+            <div class="author">Amira</div>
+            <div class="bubble">Can we see the equation again?</div>
+          </div>
+        </div>
+
+        <div class="composer">
+          <input id="chatInput" type="text" placeholder="Type a message..." />
+          <button id="sendMessage">Send</button>
+        </div>
+      </aside>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
